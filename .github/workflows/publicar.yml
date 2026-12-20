@@ -20,7 +20,7 @@ jobs:
       - name: Criar Release
         uses: softprops/action-gh-release@v2
         with:
-          name: Gil Gerenciador ${{ steps.v.outputs.num }}
+          name: Gerenciador de Arquivos ${{ steps.v.outputs.num }}
           body_path: notas/${{ github.ref_name }}.md
           files: apks/gil-gerenciador-${{ steps.v.outputs.num }}.apk
           fail_on_unmatched_files: true
